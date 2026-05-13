@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+   <h1 class="bg-primary text-center text-light p-4">HTML Heading</h1>
+   <input type="text" placeholder="Enter your name" class="m-5">
+  
+  <script >
+    
+// let btn = document.createElement('button')
+// btn.innerText = "Click me!"
+// document.body.appendChild(btn)
+
+// btn.addEventListener('click',()=>{
+//   btn.style.backgroundColor = 'green'
+//   btn.Color = 'white'
+// })
+let h1 = document.querySelector('h1')
+let Inp = document.querySelector('input')
+Inp.addEventListener('input',()=>{
+  h1.innerHTML = Inp.value.replace(/[^a-zA-Z ]/g, '')
+})
+  </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

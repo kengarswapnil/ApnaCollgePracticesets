@@ -1,0 +1,15 @@
+body{
+  font-family: 'saira',sans-serif;
+}
+
+.customwidth{
+  width: 300px;
+  height: 300px;
+  padding: 10px;
+  margin: auto;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center !important;
+}
